@@ -33,10 +33,9 @@ export PATH="\$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/
 EOF
 
 # Install AI coding tools
-curl -fsSL https://chatgpt.com/codex/install.sh | sh
-mkdir -p "$HOME/.codex"
-cp ./codex/config.toml "$HOME/.codex/config.toml"
-curl -fsSL https://claude.ai/install.sh | bash
+bash ./codex_install.sh
+bash ./claude_install.sh
+bash ./antigravity_install.sh
 
 # Install Herdr and copy the repo config to ~/.config/herdr/config.toml
 curl -fsSL https://herdr.dev/install.sh | sh
